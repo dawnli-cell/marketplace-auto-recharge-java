@@ -1,0 +1,19 @@
+# marketplace-auto-recharge-java
+
+> A Spring-style Java example for marketplace balance protection and order handoff.
+
+## What this repository proves
+
+User outcome: Shows a tested balance decision and a concrete seller-to-buyer order handoff.
+Use case: marketplace balance protection
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.account.autorecharge.configure`
+
+Infrai capabilities used: account.autorecharge.configure, email.send
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/MarketplaceServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
